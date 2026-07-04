@@ -1,0 +1,174 @@
+# 🎓 Student Grade Tracker (Java)
+
+A Java-based Student Grade Tracker that allows users to manage student records, calculate grades, and generate summary reports. The application demonstrates Object-Oriented Programming (OOP), Java Collections, and File Handling through a console-based interface.
+
+---
+
+## 📌 Features
+
+- Add Student
+- View Student Records
+- Search Student
+- Update Student Marks
+- Delete Student
+- Calculate Average Marks
+- Find Highest Marks
+- Find Lowest Marks
+- Automatic Grade Calculation
+- Summary Report
+- Save Data to File
+- Load Saved Data
+
+---
+
+## 🛠 Technologies Used
+
+- Java
+- ArrayList
+- Object-Oriented Programming (OOP)
+- File Handling
+- Scanner Class
+
+---
+
+## 📂 Project Structure
+
+```
+StudentGradeTracker/
+
+│── Main.java
+│── Student.java
+│── StudentManager.java
+│── ReportGenerator.java
+│── FileManager.java
+│── README.md
+
+└── data/
+      students.txt
+```
+
+---
+
+## Functional Modules
+
+### Student Management
+
+- Add Student
+- Update Student
+- Delete Student
+- Search Student
+
+---
+
+### Grade Calculation
+
+Grades are assigned automatically.
+
+| Marks | Grade |
+|------:|:------|
+| 90–100 | A+ |
+| 80–89 | A |
+| 70–79 | B |
+| 60–69 | C |
+| 50–59 | D |
+| Below 50 | F |
+
+---
+
+### Report Generation
+
+Displays:
+
+- Student Name
+- Marks
+- Grade
+- Highest Marks
+- Lowest Marks
+- Average Marks
+- Total Students
+
+---
+
+### File Handling
+
+Student records are stored in:
+
+```
+students.txt
+```
+
+Data is automatically loaded when the application starts.
+
+---
+
+## OOP Concepts Used
+
+- Classes
+- Objects
+- Encapsulation
+- Constructors
+- ArrayList
+- File Handling
+- Exception Handling
+
+---
+
+## Sample Output
+
+```
+===== STUDENT GRADE TRACKER =====
+
+1. Add Student
+
+2. View Students
+
+3. Search Student
+
+4. Update Marks
+
+5. Delete Student
+
+6. Generate Report
+
+7. Save Data
+
+8. Exit
+```
+
+---
+
+## Advantages
+
+- Easy to use
+- Beginner-friendly
+- Demonstrates OOP concepts
+- Data persistence using File I/O
+- Easy to extend
+
+---
+
+## Future Enhancements
+
+- Java Swing GUI
+- MySQL Database
+- Student Login
+- Subject-wise Marks
+- Attendance Management
+- Graphical Reports
+- PDF Report Generation
+
+---
+
+## 👨‍💻 Author
+
+Narender Yadav
+
+B.Tech (AI & ML)
+
+Java Internship Project
+
+---
+
+## License
+
+Developed for educational and internship purposes.
